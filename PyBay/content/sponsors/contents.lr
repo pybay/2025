@@ -1,0 +1,11 @@
+_model: redirect
+---
+title: Sponsors
+---
+target: ../sponsors/our-sponsors/
+---
+short: Sponsors
+---
+_slug: sponsors
+---
+_hidden: no

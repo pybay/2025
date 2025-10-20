@@ -1,0 +1,7 @@
+_model: redirect
+---
+short: schedule
+---
+target: ../speaking/schedule/
+---
+title: 
