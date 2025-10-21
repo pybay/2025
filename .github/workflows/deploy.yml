@@ -17,7 +17,7 @@ env:
     ${{
     github.event_name != 'pull_request'
     &&
-    github.ref == 'refs/heads/main'
+    github.ref == 'refs/heads/master'
     }}
   OUTPUT: ../_site
 
